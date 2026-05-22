@@ -1,0 +1,253 @@
+\begin{thebibliography}{10}
+\def\selectlanguageifdefined#1{
+\expandafter\ifx\csname date#1\endcsname\relax
+\else\language\csname l@#1\endcsname\fi}
+\ifx\undefined\url\def\url#1{{\small #1}}\else\fi
+\ifx\undefined\BibUrl\def\BibUrl#1{\url{#1}}\else\fi
+\ifx\undefined\BibAnnote\long\def\BibAnnote#1{(#1)}\else\fi
+\ifx\undefined\BibEmph\def\BibEmph#1{\emph{#1}}\else\fi
+
+\bibitem{Nakamoto2008}
+\selectlanguageifdefined{russian}
+Nakamoto~Satoshi. Bitcoin: A Peer-to-Peer Electronic Cash System~//
+  www.bitcoin.org.
+\newblock 2008.
+\newblock {С.}~1--9. URL:  https://bitcoin.org/bitcoin.pdf.{}
+
+\bibitem{Buterin2014}
+\selectlanguageifdefined{russian}
+Buterin~Vitalik. Ethereum White Paper: A Next Generation Smart Contract \&
+  Decentralized Application Platform~// Ethereum.
+\newblock 2014.
+\newblock {С.}~1--36. URL:
+  https://github.com/ethereum/wiki/wiki/White-Paper.{}
+
+\bibitem{Schar2020}
+\selectlanguageifdefined{russian}
+Sch{\"a}r~Fabian. Decentralized Finance: On Blockchain- and Smart
+  Contract-based Financial Markets~// SSRN Electronic Journal.
+\newblock 2020. URL:  https://www.ssrn.com/abstract=3571335.{}
+
+\bibitem{Hagele2024}
+\selectlanguageifdefined{russian}
+H{\"a}gele~Sascha. Centralized exchanges vs. decentralized exchanges in
+  cryptocurrency markets: A systematic literature review~// Electronic Markets.
+\newblock 2024.  12.
+\newblock Т.~34, {№}~1.
+\newblock {С.}~33.{}
+
+\bibitem{Hafner2023}
+\selectlanguageifdefined{russian}
+DeFi Lending Platform Liquidity Risk: The Example of Folks Finance~/
+  Matthias~Hafner, Romain~de~Luze, Nicolas~Greber {[и~др.]}~// The Journal
+  of The British Blockchain Association.
+\newblock 2023.  4.
+\newblock Т.~6, {№}~1.
+\newblock {С.}~1--8.{}
+
+\bibitem{Daian2020}
+\selectlanguageifdefined{russian}
+Flash Boys 2.0: Frontrunning in Decentralized Exchanges, Miner Extractable
+  Value, and Consensus Instability~/ Philip~Daian, Steven~Goldfeder, Tyler~Kell
+  {[и~др.]}~// 2020 IEEE Symposium on Security and Privacy (SP).
+\newblock IEEE, 2020.  5.
+\newblock {С.}~910--927.{}
+
+\bibitem{Gramlich2024}
+\selectlanguageifdefined{russian}
+Gramlich~Vincent, Jelito~Dennis, Sedlmeir~Johannes. Maximal extractable value:
+  Current understanding, categorization, and open research questions~//
+  Electronic Markets.
+\newblock 2024.
+\newblock Т.~34, {№}~1.
+\newblock {С.}~49.{}
+
+\bibitem{Kanani2018}
+\selectlanguageifdefined{russian}
+Kanani~Jaynti, Nailwal~Sandeep, Arjun~Anurag. Matic Whitepaper Version 1.1.
+\newblock 2018. URL:  https://github.com/maticnetwork/whitepaper.{}
+
+\bibitem{Kruglik2019a}
+\selectlanguageifdefined{russian}
+Kruglik~Stanislav, Nazirkhanova~Kamilla, Yanovich~Yury. Challenges beyond
+  blockchain: scaling, oracles and privacy preserving~// 2019 XVI International
+  Symposium ``Problems of Redundancy in Information and Control Systems''
+  (REDUNDANCY).
+\newblock IEEE, 2019.  10.
+\newblock {С.}~155--158. URL:
+  https://ieeexplore.ieee.org/document/9003331/.{}
+
+\bibitem{Watts2024}
+\selectlanguageifdefined{russian}
+Atlas~/ Alex~Watts, Jacob~Greene, Jeremy~Feral {[и~др.]}. URL:
+  https://www.fastlane.xyz/Atlas\_Whitepaper.pdf.{}
+
+\bibitem{bidding_games}
+\selectlanguageifdefined{russian}
+The Bidding Games: Reinforcement Learning for MEV Extraction on Polygon
+  Blockchain~/ Andrei~Seoev, Leonid~Gremyachikh, Anastasiia~Smirnova
+  {[и~др.]}~// arXiv preprint arXiv:2510.14642.
+\newblock 2025. URL:  https://arxiv.org/abs/2510.14642.{}
+
+\bibitem{Wu2024b}
+\selectlanguageifdefined{russian}
+Strategic Bidding Wars in On-chain Auctions~/ Fei~Wu, Thomas~Thiery,
+  Stefanos~Leonardos {[и~др.]}~// 2024 IEEE International Conference on
+  Blockchain and Cryptocurrency (ICBC).
+\newblock IEEE, 2024.  5.
+\newblock {С.}~503--511.{}
+
+\bibitem{Oz2024}
+\selectlanguageifdefined{russian}
+Who Wins Ethereum Block Building Auctions and Why?~/ Burak~{\"O}z, Danning~Sui,
+  Thomas~Thiery {[и~др.]}~// 6th Conference on Advances in Financial
+  Technologies.
+\newblock 2024.
+\newblock {С.}~1--22.{}
+
+\bibitem{Vostrikov2025}
+\selectlanguageifdefined{russian}
+Unpacking Maximum Extractable Value on Polygon: A Study on Atomic Arbitrage~/
+  Daniil~Vostrikov, Yash~Madhwal, Andrey~Seoev {[и~др.]}~// arXiv preprint
+  arXiv:2508.21473.
+\newblock 2025. URL:  https://arxiv.org/abs/2508.21473.{}
+
+\bibitem{Gama2014}
+\selectlanguageifdefined{russian}
+A Survey on Concept Drift Adaptation~/ Jo{\~{a}}o~Gama,
+  Indr{\.{e}}~{\v{Z}}liobait{\.{e}}, Albert~Bifet {[и~др.]}~// ACM Computing
+  Surveys.
+\newblock 2014.
+\newblock Т.~46, {№}~4.
+\newblock {С.}~1--37.{}
+
+\bibitem{Hamilton1994}
+\selectlanguageifdefined{russian}
+Hamilton~James~D. Time Series Analysis.
+\newblock Princeton: Princeton University Press, 1994.{}
+
+\bibitem{Muller2025}
+\selectlanguageifdefined{russian}
+M{\"u}ller~Sebastian, Reiffers-Masson~Alexandre. Game-Theoretic Analysis of
+  Transaction Selection in DAG-Based Distributed Ledgers~// 2025 IEEE
+  International Conference on Blockchain and Cryptocurrency (ICBC).
+\newblock IEEE, 2025.  6.
+\newblock {С.}~1--8.{}
+
+\bibitem{Garimidi2025}
+\selectlanguageifdefined{russian}
+Garimidi~Pranav, Heimbach~Lioba, Roughgarden~Tim. Transaction Fee Mechanism
+  Design for Leaderless Blockchain Protocols~// arXiv preprint
+  arXiv:2505.17885.
+\newblock 2025. URL:  https://arxiv.org/abs/2505.17885.{}
+
+\bibitem{Chaleenutthawut2024}
+\selectlanguageifdefined{russian}
+Loan Portfolio Dataset From MakerDAO Blockchain Project~/
+  Yatipa~Chaleenutthawut, Vyacheslav~Davydov, Michael~Evdokimov {[и~др.]}~//
+  IEEE Access.
+\newblock 2024.
+\newblock Т.~12.
+\newblock {С.}~24843--24854.{}
+
+\bibitem{Melnikov2025}
+\selectlanguageifdefined{russian}
+DeFi risk assessment: MakerDAO loan portfolio case~/ Ignat~Melnikov,
+  Irina~Lebedeva, Artem~Petrov {[и~др.]}~// Blockchain: Research and
+  Applications.
+\newblock 2025.  6.
+\newblock Т.~6, {№}~2.
+\newblock {С.}~100259. URL:
+  https://linkinghub.elsevier.com/retrieve/pii/S2096720924000721.{}
+
+\bibitem{Cai2017}
+\selectlanguageifdefined{russian}
+Real-Time Bidding by Reinforcement Learning in Display Advertising~/ Han~Cai,
+  Kan~Ren, Weinan~Zhang {[и~др.]}~// Proceedings of the Tenth ACM
+  International Conference on Web Search and Data Mining.
+\newblock WSDM 2017.
+\newblock ACM, 2017.  2.
+\newblock {С.}~661--670. URL:  http://dx.doi.org/10.1145/3018661.3018702.{}
+
+\bibitem{Jin2018}
+\selectlanguageifdefined{russian}
+Real-Time Bidding with Multi-Agent Reinforcement Learning in Display
+  Advertising~/ Junqi~Jin, Chengru~Song, Han~Li {[и~др.]}~// Proceedings of
+  the 27th ACM International Conference on Information and Knowledge
+  Management.
+\newblock CIKM '18.
+\newblock ACM, 2018.  10.
+\newblock {С.}~2193--2201. URL:  http://dx.doi.org/10.1145/3269206.3272021.{}
+
+\bibitem{Chen2024}
+\selectlanguageifdefined{russian}
+Real-time bidding with multi-agent reinforcement learning in multi-channel
+  display advertising~/ Chen~Chen, Gao~Wang, Baoyu~Liu {[и~др.]}~// Neural
+  Computing and Applications.
+\newblock 2024.  11.
+\newblock Т.~37, {№}~1.
+\newblock {С.}~499--511. URL:  http://dx.doi.org/10.1007/s00521-024-10649-6.{}
+
+\bibitem{Li2024}
+\selectlanguageifdefined{russian}
+Trajectory-wise Iterative Reinforcement Learning Framework for Auto-bidding~/
+  Haoming~Li, Yusen~Huo, Shuai~Dou {[и~др.]}~// Proceedings of the ACM Web
+  Conference 2024.
+\newblock WWW '24.
+\newblock ACM, 2024.  5.
+\newblock {С.}~4193--4203. URL:  http://dx.doi.org/10.1145/3589334.3645534.{}
+
+\bibitem{Cai2024}
+\selectlanguageifdefined{russian}
+User Response in Ad Auctions: An MDP Formulation of Long-term Revenue
+  Optimization~/ Yang~Cai, Zhe~Feng, Christopher~Liaw {[и~др.]}~//
+  Proceedings of the ACM Web Conference 2024.
+\newblock WWW '24.
+\newblock ACM, 2024.  5.
+\newblock {С.}~111--122. URL:  http://dx.doi.org/10.1145/3589334.3645495.{}
+
+\bibitem{Jha2024}
+\selectlanguageifdefined{russian}
+Optimizing Real-Time Bidding Strategies: An Experimental Analysis of
+  Reinforcement Learning and Machine Learning Techniques~/ Arti~Jha,
+  Harshit~Jain, Parikshit~Sharma {[и~др.]}~// Procedia Computer Science.
+\newblock 2024.
+\newblock Т. 235.
+\newblock {С.}~2017--2026. URL:
+  http://dx.doi.org/10.1016/j.procs.2024.04.191.{}
+
+\bibitem{SuttonBarto2018}
+\selectlanguageifdefined{russian}
+Sutton~Richard~S., Barto~Andrew~G. Reinforcement Learning: An Introduction.
+\newblock Second {изд.}
+\newblock Cambridge, MA: MIT Press, 2018.{}
+
+\bibitem{Schulman2017PPO}
+\selectlanguageifdefined{russian}
+Proximal Policy Optimization Algorithms~/ John~Schulman, Filip~Wolski,
+  Prafulla~Dhariwal {[и~др.]}~// arXiv preprint arXiv:1707.06347.
+\newblock 2017. URL:  https://arxiv.org/abs/1707.06347.{}
+
+\bibitem{Schulman2016GAE}
+\selectlanguageifdefined{russian}
+High-Dimensional Continuous Control Using Generalized Advantage Estimation~/
+  John~Schulman, Philipp~Moritz, Sergey~Levine {[и~др.]}~// arXiv preprint
+  arXiv:1506.02438.
+\newblock 2016. URL:  https://arxiv.org/abs/1506.02438.{}
+
+\bibitem{Brockman2016}
+\selectlanguageifdefined{russian}
+{OpenAI Gym}~/ Greg~Brockman, Vicki~Cheung, Ludwig~Pettersson {[и~др.]}~//
+  arXiv preprint arXiv:1606.01540.
+\newblock 2016. URL:  https://arxiv.org/abs/1606.01540.{}
+
+\bibitem{Raffin2021}
+\selectlanguageifdefined{russian}
+Stable-Baselines3: Reliable Reinforcement Learning Implementations~/
+  Antonin~Raffin, Ashley~Hill, Adam~Gleave {[и~др.]}~// Journal of Machine
+  Learning Research.
+\newblock 2021.
+\newblock Т.~22, {№}~268.
+\newblock {С.}~1--8.{}
+
+\end{thebibliography}

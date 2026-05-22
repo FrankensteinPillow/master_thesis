@@ -1,0 +1,46 @@
+[project]
+name = "mev-rl"
+version = "0.1.0"
+description = "Reinforcement learning for Web-3 auction bribe bidding (MIPT master thesis)."
+requires-python = ">=3.13"
+dependencies = [
+    "ipython>=9.12.0",
+    "pydantic>=2.13.2",
+    "pydantic-settings>=2.13.1",
+    "ruff>=0.15.11",
+    "typer>=0.24.1",
+    "gymnasium>=1.2.3",
+    "stable-baselines3>=2.8.0",
+    "jupyter>=1.1.1",
+    "pandas>=3.0.2",
+    "numpy>=2.4.4",
+    "scikit-learn>=1.8.0",
+    "matplotlib>=3.10.8",
+    "openpyxl>=3.1.5",
+    "torch>=2.11.0",
+]
+
+[project.scripts]
+mev-rl = "cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+sources = ["src"]
+only-include = [
+    "src/config.py",
+    "src/cli.py",
+    "src/logging_setup.py",
+    "src/agents",
+    "src/data",
+    "src/embeddings",
+    "src/envs",
+    "src/evaluation",
+    "src/experiments",
+]
+
+[tool.ruff]
+src = ["src"]
+extend-exclude = ["notebooks"]
